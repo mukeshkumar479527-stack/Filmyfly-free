@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="KdpTjR0svXdxGsu35zES0p-l4djZCmVFK8Mhtd6hit0" />
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-26P3XPT317"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-26P3XPT317');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filmyfly – Quick Site</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --text: #e8eefc;
+      --muted: #a9b3c9;
+      --accent: #5b8cff;
+      --ring: rgba(91, 140, 255, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: linear-gradient(180deg, #0b0f17 0%, #0e1526 100%);
+      color: var(--text);
+    }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      display: flex; align-items: center; gap: 12px; justify-content: space-between;
+      padding: 14px 20px; background: rgba(18, 24, 38, 0.85); backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: 0.3px; }
+    .brand img { height: 36px; width: 36px; border-radius: 8px; object-fit: cover; box-shadow: 0 0 0 3px var(--ring); }
+    .brand span { font-size: 1.1rem; }
+    nav a {
+      text-decoration: none; color: var(--text);
+      padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    nav a:hover { border-color: rgba(255,255,255,0.2); box-shadow: 0 6px 16px rgba(0,0,0,0.35); }
+
+    main { max-width: 980px; margin: 24px auto; padding: 0 16px; }
+    .card {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      padding: 20px;
+    }
+    .content-title { font-size: 1.25rem; margin: 0 0 12px; color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.875rem; }
+    pre {
+      white-space: pre-wrap; word-wrap: break-word; margin: 0; line-height: 1.55; font-size: 1rem;
+      color: var(--text);
+    }
+
+    footer { margin: 28px auto 40px; max-width: 980px; padding: 0 16px; }
+    .footer-inner {
+      background: var(--card); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px; padding: 18px; text-align: center;
+    }
+    footer h2 { margin: 8px 0 0; font-size: 1.1rem; letter-spacing: 0.4px; }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="brand">
+      <a id="logo-link" href="#" aria-label="Filmyfly logo link">
+        <img id="logo-img" src="https://devserver-preview--filmyfly-fr.netlify.app/images/cropped-0171cb9412e77d076ff1ab438af19c45-removebg-preview%20(1).png" alt="Filmyfly Logo" />
+      </a>
+      <span>Filmyfly</span>
+    </div>
+    <nav>
+      <a href="#top" id="homeBtn">Home</a>
+    </nav>
+  </header>
+
+  <!-- BODY -->
+  <main id="top">
+    <div class="card">
+      <h1 class="content-title">Filmyfly.com</h1>
+      <p class="muted"></p>
+      <pre>
+Filmyfly – Your Ultimate Destination for Movies and Reviews
+Introduction to Filmyfly
+
+Filmyfly is one of the most popular platforms for movie lovers who want easy access to the latest films, web series, and timeless classics. From Bollywood blockbusters and Hollywood hits to South Indian Hindi dubbed movies and even anime, Filmyfly brings everything together in one place. With its user-friendly interface and wide collection, it has become a go-to site for fans searching for information about their favorite films.
+
+What Makes Filmyfly Unique?
+
+Filmyfly is more than just a website for movies—it is a hub for:
+
+1. South Hindi Dubbed Movies
+
+Fans of South Indian cinema can find their favorite Tamil and Telugu movies in Hindi dubbed versions, making it easier for a wider audience to enjoy.
+
+2. Bollywood & Hollywood Movies
+
+From evergreen Bollywood classics like Mohra, Pardes, and Mann to international thrillers such as Law Abiding Citizen, Filmyfly ensures that fans of every genre are satisfied.
+
+3. Honest Movie Reviews
+
+One of the major reasons people visit Filmyfly is its in-depth and honest reviews. Whether you are in the mood for action, romance, comedy, or drama, Filmyfly helps you make an informed choice before watching.
+
+Why People Choose Filmyfly?
+
+Vast Collection: Movies in Hindi, English, Tamil, and more.
+
+Simple Navigation: Even first-time users can easily explore.
+
+Trusted Reviews: Helping users discover hidden gems and trending films.
+
+      </pre>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <h2>filmyfly.com</h2>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll to top for the Home button
+    document.getElementById('homeBtn').addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
